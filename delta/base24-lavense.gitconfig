@@ -1,0 +1,33 @@
+; tinted-delta: Lavense (base24-lavense)
+; Scheme author: Madeline Hashcube &lt;hashcube.dev&gt;
+; Template: https://github.com/jfishe/tinted-delta
+;
+; Include from ~/.gitconfig:  [include] path = ~/.config/delta/tinty.gitconfig
+; apply-delta.py (the tinty hook) replaces the four plus/minus styles with
+; backgrounds blended from these colors:
+; tinted-delta-vars: fg=#bca3b2 bg=#4c143e red=#f49ab6 green=#80d16e
+[delta]
+	dark = true
+	true-color = always
+	syntax-theme = ansi
+	minus-style = red
+	minus-emph-style = bold red "#6a2b58"
+	plus-style = green
+	plus-emph-style = bold green "#6a2b58"
+	minus-empty-line-marker-style = normal "#f49ab6"
+	plus-empty-line-marker-style = normal "#80d16e"
+	line-numbers-minus-style = "#f49ab6"
+	line-numbers-plus-style = "#80d16e"
+	line-numbers-zero-style = "#773764"
+	line-numbers-left-style = "#773764"
+	line-numbers-right-style = "#773764"
+	file-style = bold "#a3b7f3"
+	file-decoration-style = "#a3b7f3" ul
+	hunk-header-style = file line-number syntax
+	hunk-header-decoration-style = "#773764" box
+	hunk-header-file-style = "#d0a4f0"
+	hunk-header-line-number-style = "#deb250"
+	commit-style = raw
+	commit-decoration-style = "#deb250" box
+	blame-palette = "#4c143e #5b1f4b"
+	map-styles = bold purple => syntax "#6a2b58", bold cyan => syntax "#5b1f4b"
