@@ -32,7 +32,7 @@ repos:
       - id: shellcheck
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: ca7d5750ec36fb0d6a651bee7f2b9e8a8f3ae776  # frozen: v0.3.8
+    rev: 10e90d8bc9f1e08f45b243a79d7340e6d8df4020  # frozen: v0.3.11
     hooks:
       - id: rumdl-check
         args: [--fix]
