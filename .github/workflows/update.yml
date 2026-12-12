@@ -32,8 +32,7 @@ jobs:
           repo: "tinted-theming/tinty"
           tag: "v0.35.0"
 
-      # Upstream schemes plus the [[schemes.extras]] in tinty.toml; the same
-      # script and inputs as a local build.
+      # Upstream schemes only; the same script and inputs as a local build.
       - name: "Build"
         run: ./build.sh
 
